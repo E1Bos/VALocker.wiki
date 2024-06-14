@@ -15,6 +15,12 @@ My proudest feature yet, however, is **support** for other resolutions!! VALocke
 - Theming
 - Easier to maintain structure
 
+Because of all the changes, some options aren't currently available or were depricated, such as:
+- Map Specific Agents, I want to find a better way to do this, no promises on when implementation will be added.
+- Auto-Drop-Spike, Adding more tools like this may make it more complex to change resolutions, still not sure how to fix this.
+- Minimize to tray icon, VALocker is a fully-fledged GUI, I see no point keeping it as an option.
+- Most settings, I **will** add them back, but I am exhausted with all the new updates, most settings will be added later on. They can be changed in the config file as of right now.
+
 ## How to migrate
 Migrating is very easy, I've written v2.x.x with migration in mind, here's what you need to do. If you don't care about your old data, you can simply delete your old VALocker folder, download v2.x.x, and run it. Thats it.
 
@@ -31,4 +37,6 @@ Once you first open VALocker, it won't try to migrate your files any more. If yo
 4. When the GUI appears, you're done!
 
 ### Other
-If you've created your own custom locking config, it **WON'T** be migrated, since it requires changing the v1.x.x Python files. However, I've written a [guide](https://github.com/E1Bos/VALocker/wiki/Custom-Configs) (also linked above) on how to create your own config.   
+If you've created your own custom locking config, it **WON'T** be migrated, since it requires changing the v1.x.x Python files. However, I've written a [guide](https://github.com/E1Bos/VALocker/wiki/Custom-Configs) (also linked above) on how to create your own config.
+
+Brownwarrior47, I have no way to verify if the file works, so I have left it as a custom file, but I have also added the config you provided me, although I do suggest you also read the guide, as it'll help you fully automate VALocker. You can find the config [here](https://github.com/E1Bos/VALocker/blob/main/app_defaults/data/locking-configs/brown-warrior-47-config.yaml)  
