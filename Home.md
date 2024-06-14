@@ -1,3 +1,3 @@
-## Welcome to the VALocker wiki!
+## Welcome to the VALocker Wiki!
 
-I hope to add guides on how to configure VALocker to your liking, especially with the customization that VALocker v2 supports. I plan on adding guides closer to the full release.
+If your screen resolution and aspect ratio isn't yet supported, please read [Creating a Custom Config](https://github.com/E1Bos/VALocker/wiki/Custom-Configs)
