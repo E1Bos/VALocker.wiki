@@ -1,9 +1,7 @@
-# Custom Configs
-
-So, your current resolution and/or aspect ratio is not supported, don't fret, if you're willing to get your hands a little dirty, you can make VALocker work for you.
+If your current resolution and/or aspect ratio is not supported, don't fret, if you're willing to get your hands a little dirty, you can make VALocker work for you.
 
 ## Prerequisites
-- Basic knowledge of yaml syntax
+- Basic knowledge of YAML syntax
 - Text Editor
 - [ShareX](https://getsharex.com), or any other screenshot tool that provides pixel coordinates
 - **(Optional)** Tool to gather raw screen pixel color values, such as the [Powertoys Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/#color-picker)
