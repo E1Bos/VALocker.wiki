@@ -8,7 +8,7 @@ If your current resolution and/or aspect ratio is not supported, don't fret, if 
 
 ## Steps
 
-1. Download the [Custom Config](https://github.com/E1Bos/VALocker/blob/valocker-v2/app_defaults/data/locking-configs/locking-config-custom.yaml)
+1. Download the [Custom Config](https://github.com/E1Bos/VALocker/blob/main/app_defaults/data/locking-configs/locking-config-custom.yaml)
 
 ### Gathering Information
 2. Open the game and set it to borderless windowed mode.
