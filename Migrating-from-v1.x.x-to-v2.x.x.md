@@ -24,14 +24,14 @@ Because of all the changes, some options aren't currently available or were depr
 ## How to migrate
 Migrating is very easy, I've written v2.x.x with migration in mind, here's what you need to do. If you don't care about your old data, you can simply delete your old VALocker folder, download v2.x.x, and run it. Thats it.
 
-If you **do** care about migrating your data, all you need to do is replace the **OLD** VALocker executable (the v1.x.x exe) with the v2.x.x executable. Your settings, stats, and saves should be automatically converted to the new `YAML` file format and moved to the new directory. It may not seem like anything is happening, VALocker only shows the UI after it has moved all the files, so don't fret. After that, you can move the exe wherever your heart desires.
+If you **do** care about migrating your data, all you need to do is replace the **OLD** VALocker executable (the v1.x.x exe) with the v2.x.x executable. Your settings, stats, and saves should be automatically converted to the new `YAML` file format and moved to the new directory. It may not seem like anything is happening, VALocker only shows the UI after it has moved all the files, so don't fret. After that, you can move the exe wherever your heart desires. **It may seem like nothing is happening for a couple seconds (~7ish)**
 
-However, just in case, I would **STRONGLY** recommend backing up the `data` file, just in case.
+However, just in case, I would **STRONGLY** recommend backing up the `data` file.
 
 Once you first open VALocker, it won't try to migrate your files anymore. If you want to re-migrate them, go to `%APPDATA%/VALocker/settings/settings.yaml` and set the `alreadyMigrated` value to `false`.
 
 ### Steps (For the exe)
-1. Backup old files (just in case), VALocker will delete old files when it has migrated them.
+1. (Optional) Back up old files, VALocker will delete old files when it has migrated them.
 2. Download the new v2.x.x EXE
 3. Replace the old v1.x.x EXE with the new v2.x.x EXE, as seen below
 
