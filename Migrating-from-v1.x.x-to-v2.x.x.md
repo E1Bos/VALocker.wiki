@@ -32,7 +32,10 @@ Once you first open VALocker, it won't try to migrate your files anymore. If you
 
 ### Steps (For the exe)
 1. Download the new v2.x.x EXE
-2. Replace the old v1.x.x EXE with the new v2.x.x EXE
+2. Replace the old v1.x.x EXE with the new v2.x.x EXE, as seen below
+
+![image](https://github.com/E1Bos/VALocker/assets/66886116/7a9b7ed9-b416-48f6-89b3-07adcc9df284)
+
 3. Run VALocker
 4. When the GUI appears, you're done!
 
