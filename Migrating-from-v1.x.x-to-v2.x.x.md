@@ -31,13 +31,14 @@ However, just in case, I would **STRONGLY** recommend backing up the `data` file
 Once you first open VALocker, it won't try to migrate your files anymore. If you want to re-migrate them, go to `%APPDATA%/VALocker/settings/settings.yaml` and set the `alreadyMigrated` value to `false`.
 
 ### Steps (For the exe)
-1. Download the new v2.x.x EXE
-2. Replace the old v1.x.x EXE with the new v2.x.x EXE, as seen below
+1. Backup old files (just in case), VALocker will delete old files when it has migrated them.
+2. Download the new v2.x.x EXE
+3. Replace the old v1.x.x EXE with the new v2.x.x EXE, as seen below
 
 ![image](https://github.com/E1Bos/VALocker/assets/66886116/7a9b7ed9-b416-48f6-89b3-07adcc9df284)
 
-3. Run VALocker
-4. When the GUI appears, you're done!
+4. Run VALocker
+5. When the GUI appears, you're done!
 
 ### Other
 If you've created your own custom locking config, it **WON'T** be migrated, since it requires changing the v1.x.x Python files. However, I've written a [guide](https://github.com/E1Bos/VALocker/wiki/Custom-Configs) (also linked above) on how to create your own config.
