@@ -1,3 +1,5 @@
+# THIS PAGE IS NOT UP TO DATE. PLEASE WAIT TO MAKE CUSTOM CONFIGS TILL IT IS UPDATED.
+
 If your current resolution and/or aspect ratio is not supported, don't fret, if you're willing to get your hands a little dirty, you can make VALocker work for you.
 
 ## Prerequisites
